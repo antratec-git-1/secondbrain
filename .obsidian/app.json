@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Daily",
+  "defaultViewMode": "source",
+  "promptDelete": false,
+  "trashOption": "local",
+  "showUnsupportedFiles": false
+}

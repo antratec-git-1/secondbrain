@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Obsidian: per-device UI state (vermeidet Sync-Konflikte zwischen den Macs)
+.obsidian/workspace*.json
+
+# Obsidian: Cache & Papierkorb
+.obsidian/cache
+.trash/
